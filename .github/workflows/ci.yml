@@ -18,12 +18,12 @@ jobs:
   actions-lock-verify:
     permissions:
       contents: read # checkout repository to verify actions.lock
-    uses: berquerant/reusable-workflows/.github/workflows/actions-lock-verify.yml@v0.8.0
+    uses: berquerant/reusable-workflows/.github/workflows/actions-lock-verify.yml@v0.10.1
 
   ci:
     permissions:
       contents: read # checkout repository for Python uv CI
-    uses: berquerant/reusable-workflows/.github/workflows/python-uv-ci.yml@v0.8.0
+    uses: berquerant/reusable-workflows/.github/workflows/python-uv-ci.yml@v0.10.1
     with:
       python-version: "3.14"
       command: make ci
